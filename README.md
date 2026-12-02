@@ -91,6 +91,10 @@ Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GiovanniMarcaccini&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" alt="GitHub Statistics">
+<img src="https://github-readme-stats.vercel.app/api?username=GiovanniMarcaccini&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" height="165" alt="GitHub Statistics">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMarcaccini&layout=compact&
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMarcaccini&layout=compact&theme=midnight-purple&hide_border=true" height="165" alt="Most Used Languages">
+
+<img src="https://streak-stats.demolab.com?user=GiovanniMarcaccini&theme=midnight-purple&hide_border=true" width="100%" alt="GitHub Streak">
+
+</div>
