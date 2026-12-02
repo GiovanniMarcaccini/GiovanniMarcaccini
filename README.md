@@ -70,7 +70,7 @@ Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das 
 
 <div align="center">
 
-<img src="./assets/rpg/quest-log.png" width="100%" alt="Quest Log - Projetos em Destaque">
+<img src="./assets/rpg/" width="100%" alt="Quest Log - Projetos em Destaque">
 
 </div>
 
