@@ -1,4 +1,4 @@
- 
+<img width="1865" height="833" alt="image" src="https://github.com/user-attachments/assets/06dd5382-ad2b-4ea2-92b5-3d6f5ff4de32" /> 
 <div align="center">
 
 <img src="./assets/banner.png" width="100%" alt="Giovanni Marcaccini — RPG Developer Profile">
@@ -66,7 +66,7 @@ Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das 
 
 <div align="center">
 
-<img src="./assets/rpg/quest-log.png" width="100%" alt="Quest Log — Projetos em Destaque">
+<img src="assets/rpg/quest-log.png" width="100%" alt="Quest Log – Projetos em Destaque">
 
 </div>
 
