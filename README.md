@@ -1,13 +1,17 @@
 <div align="center">
 
-<img src="./assets/banner.png" width="100%" alt="Eastern fantasy pixel-art village">
+<img src="./assets/banner.png" width="100%" alt="Giovanni - Fantasy RPG Banner">
 
-# Giovanni Marcaccini
-### ⚔️ Developer · Creator · Explorer
+<br>
+
+# ⚔️ GIOVANNI MARCACCINI
+
+### `DEVELOPER` · `CREATOR` · `EXPLORER`
 
 *Explorando mundos, criando experiências e desenvolvendo soluções digitais.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-GiovanniMarcaccini-21182D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GiovanniMarcaccini)
+[🌐 Portfólio](https://github.com/GiovanniMarcaccini) ·
+[💻 GitHub](https://github.com/GiovanniMarcaccini)
 
 </div>
 
@@ -15,77 +19,89 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="35%" valign="top">
 
-## 🏯 Character Profile
+## 🧙 CHARACTER PROFILE
 
-```text
-NAME       Giovanni Marcaccini
-CLASS      Developer
-GUILD      Independent Creator
-REGION     Brazil
-STATUS     Building new experiences
-```
+**Classe:** Developer
 
-Gosto de transformar ideias em experiências digitais. Desenvolvo sites e soluções web, explorando interfaces, tecnologia e novas possibilidades.
+**Especialidade:** Web Development
+
+**Guilda:** Independent Creator
+
+**Região:** Brasil 🇧🇷
+
+**Status:** Building new adventures...
 
 </td>
-<td width="50%" valign="top">
+<td width="65%" valign="top">
 
-## ✨ Current Equipment
+## 📜 ABOUT ME
 
-- 🖥️ Desenvolvimento web
-- ⚔️ Frontend e interfaces
-- 📜 Backend e aplicações
-- 🧭 Git, GitHub e deploy
-- 🌸 Criatividade e aprendizado contínuo
+Olá! Sou Giovanni, desenvolvedor apaixonado por tecnologia, criação de experiências digitais e jogos.
+
+Gosto de transformar ideias em projetos funcionais, explorar novas tecnologias e construir soluções que unam funcionalidade e identidade visual.
+
+Atualmente, estou evoluindo minhas habilidades em desenvolvimento web e explorando novos desafios.
 
 </td>
 </tr>
 </table>
 
-## 🌳 Skill Tree
+## ✨ SKILL TREE
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,python,django,php,git,github&theme=dark" alt="Tecnologias">
-</p>
+<div align="center">
 
-## 📜 Quest Log — Featured Projects
+### ⚔️ Main Skills
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,python,django,php,git,github&theme=dark" />
+
+</div>
+
+---
+
+## 🗺️ QUEST LOG — FEATURED PROJECTS
+
+*Cada projeto é uma nova missão concluída.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🛡️ Ancore Proteção Veicular
-Website institucional.
 
-[↗ Acessar projeto](https://ancoreprotecaoveicular.com.br)
+Projeto institucional para proteção veicular.
+
+[Entrar na missão ↗](https://ancoreprotecaoveicular.com.br)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎓 Behavior Academy
-Website para uma plataforma educacional.
+### 🌿 Behavior Academy
 
-[↗ Acessar projeto](https://behavioracademy.com.br)
+Plataforma educacional com cursos e experiências digitais.
+
+[Entrar na missão ↗](https://behavioracademy.com.br)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌿 Clínica S Ajustar
-Website institucional.
+### 🏥 Clínica S Ajustar
 
-[↗ Acessar projeto](https://www.clinicasajustar.com.br)
+Website institucional para clínica de saúde.
+
+[Entrar na missão ↗](https://www.clinicasajustar.com.br)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🐉 Rensga RD
-Projeto web.
 
-[↗ Acessar projeto](https://rensga-rd.vercel.app)
+Projeto web moderno e responsivo.
+
+[Entrar na missão ↗](https://rensga-rd.vercel.app)
 
 </td>
 </tr>
@@ -93,35 +109,44 @@ Projeto web.
 <td width="50%" valign="top">
 
 ### 🌸 Rosa Berardo
+
 Website pessoal e profissional.
 
-[↗ Acessar projeto](https://s-ite-rosa-berardo.vercel.app)
+[Entrar na missão ↗](https://s-ite-rosa-berardo.vercel.app)
 
 </td>
 <td width="50%" valign="top">
 
-### 🚗 Autmais
-Website institucional automotivo.
+### 🚘 Autmais
 
-[↗ Acessar projeto](https://site-autmais.vercel.app)
+Projeto digital voltado ao segmento automotivo.
+
+[Entrar na missão ↗](https://site-autmais.vercel.app)
 
 </td>
 </tr>
 </table>
 
-## 📊 Adventure Records
+---
+
+## 📊 ADVENTURE STATS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GiovanniMarcaccini&show_icons=true&hide_border=true&bg_color=171421&title_color=C4A1FF&icon_color=D5A85B&text_color=E8E2F0" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMarcaccini&layout=compact&hide_border=true&bg_color=171421&title_color=C4A1FF&text_color=E8E2F0" alt="Most used languages">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GiovanniMarcaccini&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=FBBF24&text_color=E6EDF3" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMarcaccini&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=C084FC&text_color=E6EDF3" />
+
 </div>
 
 ---
 
 <div align="center">
 
-### 次の冒険へ — On to the next adventure.
+### 🏮 THE ADVENTURE NEVER ENDS
 
-**GITHUB · CODE · CREATE · REPEAT**
+*Keep coding. Keep creating. Keep exploring.*
+
+**Next quest: Build something extraordinary.**
 
 </div>
