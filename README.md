@@ -1,11 +1,10 @@
-
-<div align="center">
+ <div align="center">
 
 <img src="./assets/banner.png" width="100%" alt="RPG Pixel Art Banner">
 
 # ⚔️ Giovanni Marcaccini
 
-### Full Stack Developer · Independent Creator
+**Full Stack Developer • Independent Creator**
 
 *Transformando ideias em experiências digitais.*
 
@@ -19,7 +18,7 @@
 
 <div align="center">
 
-<img src="./assets/rpg/character.png" width="100%" alt="Giovanni em pixel art">
+<img src="./assets/rpg/character.png" width="75%" alt="Personagem em Pixel Art">
 
 </div>
 
@@ -27,11 +26,11 @@
 
 Sou desenvolvedor e criador de soluções digitais, interessado em transformar ideias em projetos funcionais, intuitivos e visualmente bem construídos.
 
-Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das aplicações, explorando tecnologias e aprimorando minhas habilidades constantemente.
+Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das aplicações, explorando novas tecnologias e aprimorando minhas habilidades constantemente.
 
-- 🏗️ Desenvolvimento de aplicações e sites.
+- 🧩 Desenvolvimento de aplicações e sites.
 - 🎨 Interfaces modernas e responsivas.
-- ⚙️ Integração entre frontend e backend.
+- 🔗 Integração entre frontend e backend.
 - 🚀 Aprendizado contínuo e novos desafios.
 
 ---
@@ -40,19 +39,18 @@ Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das 
 
 <div align="center">
 
-<img src="./assets/rpg/skill-tree.png" width="100%" alt="Skill Tree — Tecnologias e habilidades">
+<img src="./assets/rpg/skill-tree.png" width="100%" alt="Árvore de habilidades e tecnologias">
 
 </div>
 
-### 🛠️ Tecnologias e ferramentas
+### Tecnologias e ferramentas
 
 **Frontend**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 **Backend**
@@ -68,11 +66,11 @@ Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das 
 
 ---
 
-## 📖 Quest Log — Projetos em Destaque
+## 🗺️ Quest Log — Projetos em Destaque
 
 <div align="center">
 
-<img src="./assets/rpg/quest-log.png" width="100%" alt="Quest Log — Projetos em destaque">
+<img src="./assets/rpg/quest-log.png" width="100%" alt="Quest Log - Projetos em Destaque">
 
 </div>
 
@@ -93,22 +91,6 @@ Gosto de trabalhar tanto na experiência visual quanto na lógica por trás das 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=GiovanniMarcaccini&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" width="100%" alt="GitHub Statistics">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GiovanniMarcaccini&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true" alt="GitHub Statistics">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMarcaccini&layout=compact&theme=midnight-purple&hide_border=true" width="100%" alt="Most Used Languages">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=GiovanniMarcaccini&theme=midnight-purple&hide_border=true" width="100%" alt="GitHub Contribution Streak">
-
-</div>
-
----
-
-<div align="center">
-
-🌙 **The adventure is never over.**
-
-*Cada projeto é uma nova missão. Cada desafio, uma oportunidade de evoluir.*
-
-**Obrigado por visitar meu perfil!**
-
-</div>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GiovanniMarcaccini&layout=compact&
